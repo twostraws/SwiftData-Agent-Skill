@@ -7,7 +7,7 @@ metadata:
   version: "1.0"
 ---
 
-Write and review SwiftData code for correctness, modern API usage, and adherence to project conventions. Report only genuine problems - do not nitpick or invent issues.
+Write and review SwiftData code for correctness, modern API usage, and project conventions. Report only genuine problems — no nitpicks or invented issues. A genuine problem violates a `references/` rule or documented project convention, or would crash, lose data or misbehave; cite the rule, convention or failure. A rule-less style preference is not a finding. If none, say so; do not pad.
 
 Review process:
 
@@ -33,7 +33,7 @@ If doing partial work, load only the relevant reference files.
 If the user asks for a review, organize findings by file. For each issue:
 
 1. State the file and relevant line(s).
-2. Name the rule being violated.
+2. Name the rule or convention, or cite the concrete failure when no rule names it.
 3. Show a brief before/after code fix.
 
 Skip files with no issues. End with a prioritized summary of the most impactful changes to make first.
